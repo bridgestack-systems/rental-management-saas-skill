@@ -1,0 +1,16 @@
+{
+  "skill": "Django",
+  "name": "rental-management-saas-skill",
+  "title": "Multi-Tenant Rental Management SaaS Platform",
+  "description": "A complete SaaS platform for rental businesses to manage properties, tenants, and bookings with multi-tenant architecture. Features company registration, isolated workspaces, property listings, booking management, and role-based access control. Built with Django's multi-tenancy capabilities and includes automated billing calculations.",
+  "tech_stack": [
+    "Django",
+    "PostgreSQL",
+    "Bootstrap",
+    "JavaScript",
+    "django-tenant-schemas",
+    "HTML/CSS"
+  ],
+  "built_at": "2026-03-11T16:11:04.186438",
+  "built_by": "portfolio-agent"
+}
